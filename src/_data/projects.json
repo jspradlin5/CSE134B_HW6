@@ -1,0 +1,45 @@
+
+[
+    {
+        "slug": "soccer-prediction",
+        "title": "Machine Learning: Soccer Prediction Model",
+        "summary": "A probabilistic machine learning project that analyzes soccer data and predicts scoring opportunities.",
+        "category": "Machine Learning",
+        "description": "This project explores how Bayesian Networks and Hidden Markov Models can be used to analyze soccer data and predict scoring opportunities.",
+        "skills": [
+            "Machine Learning",
+            "Bayesian Networks",
+            "Hidden Markov Models",
+            "Probability"
+        ],
+        "learning": "This project helped me understand how probabilistic models can be applied to real-world prediction problems."
+    },
+    {
+        "slug": "nachos-operating-system",
+        "title": "Nachos Operating System",
+        "summary": "An operating systems project involving thread management, system calls, and virtual memory.",
+        "category": "Software Engineering",
+        "description": "This project involved implementing operating system functionality in Nachos, including thread synchronization, user program execution, and virtual memory management.",
+        "skills": [
+            "Java",
+            "Operating Systems",
+            "Concurrency",
+            "Virtual Memory"
+        ],
+        "learning": "This project strengthened my understanding of how operating systems manage resources and coordinate concurrent processes."
+    },
+    {
+        "slug": "cmos-d-flip-flop",
+        "title": "CMOS D Flip-Flop Design",
+        "summary": "A digital hardware design project exploring CMOS circuitry and sequential logic.",
+        "category": "Hardware Engineering",
+        "description": "This project focuses on the design of a D flip-flop using CMOS circuit techniques and the behavior of sequential digital circuits.",
+        "skills": [
+            "CMOS Design",
+            "Digital Logic",
+            "Sequential Circuits",
+            "Circuit Analysis"
+        ],
+        "learning": "This project helped me connect transistor-level circuit design with the behavior of digital storage elements."
+    }
+]

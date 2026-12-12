@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} | Jude Spradlin</title>
+
+    <meta name="description"
+          content="Jude Spradlin's Computer Engineering portfolio.">
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+
+    <script src="/theme.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <p>Jude Spradlin's Portfolio</p>
+
+        {% include "nav.njk" %}
+
+        <button id="theme-toggle" type="button" hidden>
+            Switch to Dark Mode
+        </button>
+    </header>
+
+    {{ content | safe }}
+
+    {% include "footer.njk" %}
+</body>
+</html>

@@ -1,0 +1,72 @@
+---
+layout: layout.njk
+title: Projects
+navKey: projects
+permalink: "projects.html"
+---
+
+<main id="content">
+    <h1>Engineering Projects</h1>
+
+    <section>
+        <h2>My Work</h2>
+
+        <p>
+            Explore my projects in computer engineering,
+            hardware design, software development,
+            and machine learning.
+        </p>
+
+        {% for project in projects %}
+        <article class="project-card" id="{{ project.slug }}">
+
+            <h3>{{ project.title }}</h3>
+
+            <p>
+                <strong>Category:</strong>
+                {{ project.category }}
+            </p>
+
+            <p>{{ project.summary }}</p>
+
+            <a href="/projects/{{ project.slug }}/">
+                View Project Details
+            </a>
+
+        </article>
+        {% endfor %}
+
+    </section>
+
+<section>
+    <h2>Explore My GitHub Repositories</h2>
+
+    <p>
+        Browse my recent public repositories to explore my
+        programming experience, source code, and technical work.
+    </p>
+
+    <p>
+        <a href="https://github.com/jspradlin5?tab=repositories">
+            View All Repositories on GitHub
+        </a>
+    </p>
+
+    <button id="repo-mode-toggle"
+            type="button"
+            aria-controls="github-repositories"
+            hidden>
+        Switch to Compact Mode
+    </button>
+
+    <github-panel id="github-repositories"></github-panel>
+
+    <noscript>
+        <p>
+            Enable JavaScript to browse live repository data,
+            or use the GitHub link above.
+        </p>
+    </noscript>
+</section>
+</main>
+<script src="/github-panel.js" defer></script>
